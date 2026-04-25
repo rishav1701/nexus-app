@@ -1,5 +1,5 @@
 import { useQuery, useMutation } from '@tanstack/react-query';
-import { authAPI, volunteerAPI, ngoAPI, tasksAPI, matchingAPI, heatmapAPI, disasterAPI, foodAPI, eventsAPI } from './api';
+import { authAPI, volunteerAPI, ngoAPI, tasksAPI, matchingAPI, heatmapAPI, disasterAPI, foodAPI, eventsAPI } from '../services/api';
 
 // Auth hooks
 export const useLogin = () => {
