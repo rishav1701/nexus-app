@@ -1,7 +1,7 @@
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
-import { useAuthStore } from '../../stores/authStore';
-import { ROLE_CONFIGS } from '../../utils/constants';
+import { useAuthStore } from '../stores/authStore';
+import { ROLE_CONFIGS } from '../utils/constants';
 import { Menu, X, LogOut } from 'lucide-react';
 
 export const Navbar = () => {

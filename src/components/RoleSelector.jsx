@@ -1,6 +1,6 @@
 import React from 'react';
-import { useAuthStore } from '../../stores/authStore';
-import { ROLE_CONFIGS } from '../../utils/constants';
+import { useAuthStore } from '../stores/authStore';
+import { ROLE_CONFIGS } from '../utils/constants';
 
 export const RoleSelector = ({ onSelect }) => {
   const roles = Object.entries(ROLE_CONFIGS).map(([id, config]) => ({

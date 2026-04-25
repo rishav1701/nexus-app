@@ -1,6 +1,6 @@
 import React from 'react';
 import { Navigate } from 'react-router-dom';
-import { useAuthStore } from '../../stores/authStore';
+import { useAuthStore } from '../stores/authStore';
 
 export const ProtectedRoute = ({ children, requiredRoles }) => {
   const { isAuthenticated, role } = useAuthStore();

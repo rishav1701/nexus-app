@@ -1,5 +1,5 @@
 import express from 'express';
-import cors from 'express-cors';
+import cors from 'cors';
 import 'dotenv/config';
 import { initializeDatabase, db } from './config/database.js';
 import authRoutes from './routes/auth.js';
