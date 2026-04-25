@@ -1,0 +1,125 @@
+export const ROLE_CONFIGS = {
+  volunteer: {
+    label: 'Volunteer',
+    color: '#14B8A6',
+    icon: '💚',
+    modules: [
+      { id: 'dashboard', label: 'Dashboard', icon: '📊' },
+      { id: 'tasks', label: 'Find Tasks', icon: '🎯' },
+      { id: 'events', label: 'Events', icon: '🎉' },
+      { id: 'impact', label: 'My Impact', icon: '⭐' },
+      { id: 'profile', label: 'Profile', icon: '👤' },
+    ],
+  },
+  ngo: {
+    label: 'NGO Admin',
+    color: '#1E3A8A',
+    icon: '🏢',
+    modules: [
+      { id: 'dashboard', label: 'Dashboard', icon: '📊' },
+      { id: 'create-task', label: 'Create Task', icon: '➕' },
+      { id: 'volunteers', label: 'Volunteers', icon: '👥' },
+      { id: 'events', label: 'Events', icon: '🎉' },
+      { id: 'analytics', label: 'Analytics', icon: '📈' },
+    ],
+  },
+  citizen: {
+    label: 'Citizen',
+    color: '#EA580C',
+    icon: '🏠',
+    modules: [
+      { id: 'dashboard', label: 'Home', icon: '🏠' },
+      { id: 'report-issue', label: 'Report Issue', icon: '🚨' },
+      { id: 'browse-ngos', label: 'Browse NGOs', icon: '🔍' },
+      { id: 'help-needed', label: 'Need Help?', icon: '🤝' },
+    ],
+  },
+  government: {
+    label: 'Government',
+    color: '#7C3AED',
+    icon: '🏛️',
+    modules: [
+      { id: 'command-center', label: 'Command Center', icon: '🎯' },
+      { id: 'heatmap', label: 'Need Heatmap', icon: '🗺️' },
+      { id: 'disasters', label: 'Disasters', icon: '🚨' },
+      { id: 'analytics', label: 'Analytics', icon: '📈' },
+    ],
+  },
+  donor: {
+    label: 'Donor',
+    color: '#0891B2',
+    icon: '💎',
+    modules: [
+      { id: 'dashboard', label: 'Dashboard', icon: '📊' },
+      { id: 'opportunities', label: 'Impact Opportunities', icon: '🎯' },
+      { id: 'impact-tracking', label: 'Track Impact', icon: '📈' },
+      { id: 'events', label: 'Events', icon: '🎉' },
+    ],
+  },
+  responder: {
+    label: 'Emergency Responder',
+    color: '#DC2626',
+    icon: '🚨',
+    modules: [
+      { id: 'active-incidents', label: 'Active Incidents', icon: '🚨' },
+      { id: 'dispatch', label: 'Dispatch', icon: '📍' },
+      { id: 'resources', label: 'Resources', icon: '🛠️' },
+      { id: 'reports', label: 'Reports', icon: '📄' },
+    ],
+  },
+};
+
+export const CATEGORIES = {
+  VOLUNTEER_SKILLS: [
+    'Medical',
+    'Engineering',
+    'Teaching',
+    'Legal Aid',
+    'Counseling',
+    'Logistics',
+    'IT',
+    'Construction',
+    'Agriculture',
+    'Social Work',
+  ],
+  TASK_CATEGORIES: [
+    'Medical Camp',
+    'Disaster Relief',
+    'Food Distribution',
+    'Elderly Care',
+    'Child Protection',
+    'Education',
+    'Environmental',
+    'Community Service',
+    'Emergency Response',
+  ],
+  HEATMAP_CATEGORIES: [
+    'Hunger Zones',
+    'Flood-Prone Areas',
+    'Food Shortage',
+    'Blood Shortage',
+    'School Dropout',
+    'Sanitation Issues',
+    'Women Safety',
+    'Elderly Care Gaps',
+    'Disease Outbreaks',
+  ],
+  DISASTER_TYPES: [
+    'Flood',
+    'Fire',
+    'Earthquake',
+    'Storm',
+    'Landslide',
+    'Cyclone',
+    'Epidemic',
+    'Industrial Accident',
+    'Traffic Accident',
+  ],
+};
+
+export const PRIORITY_LEVELS = {
+  low: { label: 'Low', color: '#10B981' },
+  medium: { label: 'Medium', color: '#F59E0B' },
+  high: { label: 'High', color: '#EF4444' },
+  critical: { label: 'Critical', color: '#7C3AED' },
+};
